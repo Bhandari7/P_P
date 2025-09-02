@@ -1,0 +1,147 @@
+2025-09-02 18:14:46,590: INFO: main: welcome to logging 
+2025-09-02 18:15:22,746: INFO: main: welcome to logging 
+2025-09-02 18:17:55,920: INFO: main: welcome to logging 
+2025-09-02 18:17:57,708: INFO: main: welcome to logging 
+2025-09-02 18:17:58,876: INFO: main: welcome to logging 
+2025-09-02 18:18:56,147: INFO: main: welcome to logging 
+2025-09-02 18:19:03,473: INFO: main: welcome to logging 
+2025-09-02 22:17:45,608: INFO: common: yaml file: config\config.yaml loaded successfuly
+2025-09-02 22:17:45,608: INFO: common: yaml file: params.yaml loaded successfuly
+2025-09-02 22:17:45,610: INFO: common: created directory at : artifacts
+2025-09-02 22:17:45,612: INFO: common: created directory at : artifacts/data_ingestion
+2025-09-02 22:17:47,970: INFO: 1434958058: artifacts/data_ingestion/data.zip download! with following info: 
+Connection: close
+Content-Length: 7903594
+Cache-Control: max-age=300
+Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
+Content-Type: application/zip
+ETag: "dbc016a060da18070593b83afff580c9b300f0b6ea4147a7988433e04df246ca"
+Strict-Transport-Security: max-age=31536000
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-XSS-Protection: 1; mode=block
+X-GitHub-Request-Id: BE64:11C9D8:4EFE5:A70C6:68B71FB1
+Accept-Ranges: bytes
+Date: Tue, 02 Sep 2025 16:47:47 GMT
+Via: 1.1 varnish
+X-Served-By: cache-bom-vanm7210043-BOM
+X-Cache: MISS
+X-Cache-Hits: 0
+X-Timer: S1756831666.471924,VS0,VE635
+Vary: Authorization,Accept-Encoding
+Access-Control-Allow-Origin: *
+Cross-Origin-Resource-Policy: cross-origin
+X-Fastly-Request-ID: 45b756a2973735dd3c8d5d24ef60e7bab954a87d
+Expires: Tue, 02 Sep 2025 16:52:47 GMT
+Source-Age: 0
+
+
+2025-09-02 22:35:46,653: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<
+2025-09-02 22:35:46,653: INFO: common: yaml file: config\config.yaml loaded successfuly
+2025-09-02 22:35:46,653: INFO: common: yaml file: params.yaml loaded successfuly
+2025-09-02 22:35:46,653: INFO: common: created directory at : artifacts
+2025-09-02 22:35:46,659: INFO: common: created directory at : artifacts/data_ingestion
+2025-09-02 22:35:46,659: ERROR: main: name 'roud' is not defined
+Traceback (most recent call last):
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\main.py", line 8, in <module>
+    data_ingestion.main()
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\pipeline\stage_01_data_ingestion.py", line 13, in main
+    data_ingestion.download_file()
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\components\data_ingestion.py", line 24, in download_file
+    logger.info(f"File already exists of size: {get_size(Path(self.config.local_data_file))}")
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vijay\miniconda3\envs\conda_311\Lib\site-packages\ensure\main.py", line 872, in __call__
+    return_val = self.f(*args, **kwargs)
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\utils\common.py", line 34, in get_size
+    size_in_kb = roud(os.path.getsize(path)/1014)
+                 ^^^^
+NameError: name 'roud' is not defined
+2025-09-02 22:36:32,619: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<
+2025-09-02 22:36:32,619: INFO: common: yaml file: config\config.yaml loaded successfuly
+2025-09-02 22:36:32,619: INFO: common: yaml file: params.yaml loaded successfuly
+2025-09-02 22:36:32,619: INFO: common: created directory at : artifacts
+2025-09-02 22:36:32,619: INFO: common: created directory at : artifacts/data_ingestion
+2025-09-02 22:36:32,619: INFO: data_ingestion: File already exists of size: ~7794 KB
+2025-09-02 22:36:32,736: INFO: main: >>>>>>> stage Data Ingestion stage completed <<<<<<
+
+
+2025-09-02 22:37:02,388: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<
+2025-09-02 22:37:02,390: INFO: common: yaml file: config\config.yaml loaded successfuly
+2025-09-02 22:37:02,390: INFO: common: yaml file: params.yaml loaded successfuly
+2025-09-02 22:37:02,390: INFO: common: created directory at : artifacts
+2025-09-02 22:37:02,390: INFO: common: created directory at : artifacts/data_ingestion
+2025-09-02 22:37:06,157: INFO: data_ingestion: artifacts/data_ingestion/data.zip download! with following info: 
+Connection: close
+Content-Length: 7903594
+Cache-Control: max-age=300
+Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
+Content-Type: application/zip
+ETag: "dbc016a060da18070593b83afff580c9b300f0b6ea4147a7988433e04df246ca"
+Strict-Transport-Security: max-age=31536000
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-XSS-Protection: 1; mode=block
+X-GitHub-Request-Id: BE64:11C9D8:4EFE5:A70C6:68B71FB1
+Accept-Ranges: bytes
+Date: Tue, 02 Sep 2025 17:07:05 GMT
+Via: 1.1 varnish
+X-Served-By: cache-bom-vanm7210054-BOM
+X-Cache: HIT
+X-Cache-Hits: 0
+X-Timer: S1756832825.797730,VS0,VE214
+Vary: Authorization,Accept-Encoding
+Access-Control-Allow-Origin: *
+Cross-Origin-Resource-Policy: cross-origin
+X-Fastly-Request-ID: 2d34d74267c60eb9fa1cf147dab7112f1d1dfdef
+Expires: Tue, 02 Sep 2025 17:12:05 GMT
+Source-Age: 0
+
+
+2025-09-02 22:37:06,294: INFO: main: >>>>>>> stage Data Ingestion stage completed <<<<<<
+
+
+2025-09-02 22:37:25,230: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<
+2025-09-02 22:37:25,230: INFO: common: yaml file: config\config.yaml loaded successfuly
+2025-09-02 22:37:25,230: INFO: common: yaml file: params.yaml loaded successfuly
+2025-09-02 22:37:25,230: INFO: common: created directory at : artifacts
+2025-09-02 22:37:25,230: INFO: common: created directory at : artifacts/data_ingestion
+2025-09-02 22:37:26,248: INFO: data_ingestion: artifacts/data_ingestion/data.zip download! with following info: 
+Connection: close
+Content-Length: 7903594
+Cache-Control: max-age=300
+Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
+Content-Type: application/zip
+ETag: "dbc016a060da18070593b83afff580c9b300f0b6ea4147a7988433e04df246ca"
+Strict-Transport-Security: max-age=31536000
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-XSS-Protection: 1; mode=block
+X-GitHub-Request-Id: BE64:11C9D8:4EFE5:A70C6:68B71FB1
+Accept-Ranges: bytes
+Date: Tue, 02 Sep 2025 17:07:25 GMT
+Via: 1.1 varnish
+X-Served-By: cache-bom-vanm7210097-BOM
+X-Cache: HIT
+X-Cache-Hits: 1
+X-Timer: S1756832845.383020,VS0,VE8
+Vary: Authorization,Accept-Encoding
+Access-Control-Allow-Origin: *
+Cross-Origin-Resource-Policy: cross-origin
+X-Fastly-Request-ID: 37c0fe5ab42fea2efcc083c5191099f610a35459
+Expires: Tue, 02 Sep 2025 17:12:25 GMT
+Source-Age: 20
+
+
+2025-09-02 22:37:26,373: INFO: main: >>>>>>> stage Data Ingestion stage completed <<<<<<
+
+
+2025-09-02 22:37:54,941: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<
+2025-09-02 22:37:54,945: INFO: common: yaml file: config\config.yaml loaded successfuly
+2025-09-02 22:37:54,945: INFO: common: yaml file: params.yaml loaded successfuly
+2025-09-02 22:37:54,945: INFO: common: created directory at : artifacts
+2025-09-02 22:37:54,945: INFO: common: created directory at : artifacts/data_ingestion
+2025-09-02 22:37:54,945: INFO: data_ingestion: File already exists of size: ~7794 KB
+2025-09-02 22:37:55,051: INFO: main: >>>>>>> stage Data Ingestion stage completed <<<<<<
+
+
