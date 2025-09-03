@@ -1,15 +1,13 @@
-2025-09-02 18:14:46,590: INFO: main: welcome to logging 
-2025-09-02 18:15:22,746: INFO: main: welcome to logging 
-2025-09-02 18:17:55,920: INFO: main: welcome to logging 
-2025-09-02 18:17:57,708: INFO: main: welcome to logging 
-2025-09-02 18:17:58,876: INFO: main: welcome to logging 
-2025-09-02 18:18:56,147: INFO: main: welcome to logging 
-2025-09-02 18:19:03,473: INFO: main: welcome to logging 
-2025-09-02 22:17:45,608: INFO: common: yaml file: config\config.yaml loaded successfuly
-2025-09-02 22:17:45,608: INFO: common: yaml file: params.yaml loaded successfuly
-2025-09-02 22:17:45,610: INFO: common: created directory at : artifacts
-2025-09-02 22:17:45,612: INFO: common: created directory at : artifacts/data_ingestion
-2025-09-02 22:17:47,970: INFO: 1434958058: artifacts/data_ingestion/data.zip download! with following info: 
+[2025-09-03 21:52:54,302: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 21:52:54,304: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 21:52:54,304: INFO: common: created directory at: artifacts]
+[2025-09-03 21:52:54,305: INFO: common: created directory at: artifacts/model_trainer]
+[2025-09-03 22:00:43,334: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-09-03 22:00:43,338: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:00:43,340: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:00:43,340: INFO: common: created directory at: artifacts]
+[2025-09-03 22:00:43,341: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-03 22:00:45,777: INFO: data_ingestion: artifacts/data_ingestion/data.zip download! with following info: 
 Connection: close
 Content-Length: 7903594
 Cache-Control: max-age=300
@@ -20,128 +18,665 @@ Strict-Transport-Security: max-age=31536000
 X-Content-Type-Options: nosniff
 X-Frame-Options: deny
 X-XSS-Protection: 1; mode=block
-X-GitHub-Request-Id: BE64:11C9D8:4EFE5:A70C6:68B71FB1
+X-GitHub-Request-Id: 9A42:324B2:156BE:2E5E2:68B86D34
 Accept-Ranges: bytes
-Date: Tue, 02 Sep 2025 16:47:47 GMT
+Date: Wed, 03 Sep 2025 16:30:44 GMT
 Via: 1.1 varnish
-X-Served-By: cache-bom-vanm7210043-BOM
+X-Served-By: cache-bom-vanm7210060-BOM
 X-Cache: MISS
 X-Cache-Hits: 0
-X-Timer: S1756831666.471924,VS0,VE635
+X-Timer: S1756917044.298551,VS0,VE657
 Vary: Authorization,Accept-Encoding
 Access-Control-Allow-Origin: *
 Cross-Origin-Resource-Policy: cross-origin
-X-Fastly-Request-ID: 45b756a2973735dd3c8d5d24ef60e7bab954a87d
-Expires: Tue, 02 Sep 2025 16:52:47 GMT
+X-Fastly-Request-ID: 18f687f656a4eea2e06187acf5560df67ad87390
+Expires: Wed, 03 Sep 2025 16:35:44 GMT
 Source-Age: 0
 
+]
+[2025-09-03 22:00:45,871: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
 
-2025-09-02 22:35:46,653: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<
-2025-09-02 22:35:46,653: INFO: common: yaml file: config\config.yaml loaded successfuly
-2025-09-02 22:35:46,653: INFO: common: yaml file: params.yaml loaded successfuly
-2025-09-02 22:35:46,653: INFO: common: created directory at : artifacts
-2025-09-02 22:35:46,659: INFO: common: created directory at : artifacts/data_ingestion
-2025-09-02 22:35:46,659: ERROR: main: name 'roud' is not defined
+x==========x]
+[2025-09-03 22:00:45,871: INFO: main: >>>>>> stage Data Validation stage started <<<<<<]
+[2025-09-03 22:00:45,873: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:00:45,874: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:00:45,875: INFO: common: created directory at: artifacts]
+[2025-09-03 22:00:45,875: INFO: common: created directory at: artifacts/data_validation]
+[2025-09-03 22:00:45,877: INFO: main: >>>>>> stage Data Validation stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:00:45,877: INFO: main: >>>>>> stage Data Transformation stage started <<<<<<]
+[2025-09-03 22:00:45,880: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:00:45,882: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:00:45,883: INFO: common: created directory at: artifacts]
+[2025-09-03 22:00:45,884: INFO: common: created directory at: artifacts/data_transformation]
+[2025-09-03 22:00:49,666: INFO: main: >>>>>> stage Data Transformation stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:00:49,666: INFO: main: *******************]
+[2025-09-03 22:00:49,666: INFO: main: >>>>>> stage Model Trainer stage started <<<<<<]
+[2025-09-03 22:00:49,669: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:00:49,670: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:00:49,670: INFO: common: created directory at: artifacts]
+[2025-09-03 22:00:49,671: INFO: common: created directory at: artifacts/model_trainer]
+[2025-09-03 22:00:57,892: ERROR: main: TrainingArguments.__init__() got an unexpected keyword argument 'evaluation_strategy']
 Traceback (most recent call last):
-  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\main.py", line 8, in <module>
-    data_ingestion.main()
-  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\pipeline\stage_01_data_ingestion.py", line 13, in main
-    data_ingestion.download_file()
-  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\components\data_ingestion.py", line 24, in download_file
-    logger.info(f"File already exists of size: {get_size(Path(self.config.local_data_file))}")
-                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\vijay\miniconda3\envs\conda_311\Lib\site-packages\ensure\main.py", line 872, in __call__
-    return_val = self.f(*args, **kwargs)
-                 ^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\utils\common.py", line 34, in get_size
-    size_in_kb = roud(os.path.getsize(path)/1014)
-                 ^^^^
-NameError: name 'roud' is not defined
-2025-09-02 22:36:32,619: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<
-2025-09-02 22:36:32,619: INFO: common: yaml file: config\config.yaml loaded successfuly
-2025-09-02 22:36:32,619: INFO: common: yaml file: params.yaml loaded successfuly
-2025-09-02 22:36:32,619: INFO: common: created directory at : artifacts
-2025-09-02 22:36:32,619: INFO: common: created directory at : artifacts/data_ingestion
-2025-09-02 22:36:32,619: INFO: data_ingestion: File already exists of size: ~7794 KB
-2025-09-02 22:36:32,736: INFO: main: >>>>>>> stage Data Ingestion stage completed <<<<<<
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\main.py", line 51, in <module>
+    model_trainer.main()
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\pipeline\stage_04_model_trainer.py", line 14, in main
+    model_trainer_config.train()
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\conponents\model_trainer.py", line 34, in train
+    trainer_args = TrainingArguments(
+                   ^^^^^^^^^^^^^^^^^^
+TypeError: TrainingArguments.__init__() got an unexpected keyword argument 'evaluation_strategy'
+[2025-09-03 22:04:42,569: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-09-03 22:04:42,572: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:04:42,573: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:04:42,574: INFO: common: created directory at: artifacts]
+[2025-09-03 22:04:42,574: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-03 22:04:42,574: INFO: data_ingestion: File already exists of size: ~ 7718 KB]
+[2025-09-03 22:04:42,656: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
 
+x==========x]
+[2025-09-03 22:04:42,657: INFO: main: >>>>>> stage Data Validation stage started <<<<<<]
+[2025-09-03 22:04:42,659: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:04:42,660: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:04:42,661: INFO: common: created directory at: artifacts]
+[2025-09-03 22:04:42,662: INFO: common: created directory at: artifacts/data_validation]
+[2025-09-03 22:04:42,663: INFO: main: >>>>>> stage Data Validation stage completed <<<<<<
 
-2025-09-02 22:37:02,388: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<
-2025-09-02 22:37:02,390: INFO: common: yaml file: config\config.yaml loaded successfuly
-2025-09-02 22:37:02,390: INFO: common: yaml file: params.yaml loaded successfuly
-2025-09-02 22:37:02,390: INFO: common: created directory at : artifacts
-2025-09-02 22:37:02,390: INFO: common: created directory at : artifacts/data_ingestion
-2025-09-02 22:37:06,157: INFO: data_ingestion: artifacts/data_ingestion/data.zip download! with following info: 
-Connection: close
-Content-Length: 7903594
-Cache-Control: max-age=300
-Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
-Content-Type: application/zip
-ETag: "dbc016a060da18070593b83afff580c9b300f0b6ea4147a7988433e04df246ca"
-Strict-Transport-Security: max-age=31536000
-X-Content-Type-Options: nosniff
-X-Frame-Options: deny
-X-XSS-Protection: 1; mode=block
-X-GitHub-Request-Id: BE64:11C9D8:4EFE5:A70C6:68B71FB1
-Accept-Ranges: bytes
-Date: Tue, 02 Sep 2025 17:07:05 GMT
-Via: 1.1 varnish
-X-Served-By: cache-bom-vanm7210054-BOM
-X-Cache: HIT
-X-Cache-Hits: 0
-X-Timer: S1756832825.797730,VS0,VE214
-Vary: Authorization,Accept-Encoding
-Access-Control-Allow-Origin: *
-Cross-Origin-Resource-Policy: cross-origin
-X-Fastly-Request-ID: 2d34d74267c60eb9fa1cf147dab7112f1d1dfdef
-Expires: Tue, 02 Sep 2025 17:12:05 GMT
-Source-Age: 0
+x==========x]
+[2025-09-03 22:04:42,663: INFO: main: >>>>>> stage Data Transformation stage started <<<<<<]
+[2025-09-03 22:04:42,665: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:04:42,666: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:04:42,667: INFO: common: created directory at: artifacts]
+[2025-09-03 22:04:42,667: INFO: common: created directory at: artifacts/data_transformation]
+[2025-09-03 22:04:44,861: INFO: main: >>>>>> stage Data Transformation stage completed <<<<<<
 
+x==========x]
+[2025-09-03 22:04:44,861: INFO: main: *******************]
+[2025-09-03 22:04:44,861: INFO: main: >>>>>> stage Model Trainer stage started <<<<<<]
+[2025-09-03 22:04:44,864: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:04:44,865: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:04:44,865: INFO: common: created directory at: artifacts]
+[2025-09-03 22:04:44,865: INFO: common: created directory at: artifacts/model_trainer]
+[2025-09-03 22:04:52,886: ERROR: main: TrainingArguments.__init__() got an unexpected keyword argument 'evaluation_strategy']
+Traceback (most recent call last):
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\main.py", line 51, in <module>
+    model_trainer.main()
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\pipeline\stage_04_model_trainer.py", line 14, in main
+    model_trainer_config.train()
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\conponents\model_trainer.py", line 34, in train
+    trainer_args = TrainingArguments(
+                   ^^^^^^^^^^^^^^^^^^
+TypeError: TrainingArguments.__init__() got an unexpected keyword argument 'evaluation_strategy'
+[2025-09-03 22:09:29,090: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-09-03 22:09:29,093: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:09:29,095: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:09:29,096: INFO: common: created directory at: artifacts]
+[2025-09-03 22:09:29,096: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-03 22:09:29,097: INFO: data_ingestion: File already exists of size: ~ 7718 KB]
+[2025-09-03 22:09:29,184: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
 
-2025-09-02 22:37:06,294: INFO: main: >>>>>>> stage Data Ingestion stage completed <<<<<<
+x==========x]
+[2025-09-03 22:09:29,184: INFO: main: >>>>>> stage Data Validation stage started <<<<<<]
+[2025-09-03 22:09:29,187: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:09:29,188: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:09:29,188: INFO: common: created directory at: artifacts]
+[2025-09-03 22:09:29,189: INFO: common: created directory at: artifacts/data_validation]
+[2025-09-03 22:09:29,190: INFO: main: >>>>>> stage Data Validation stage completed <<<<<<
 
+x==========x]
+[2025-09-03 22:09:29,190: INFO: main: >>>>>> stage Data Transformation stage started <<<<<<]
+[2025-09-03 22:09:29,192: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:09:29,194: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:09:29,194: INFO: common: created directory at: artifacts]
+[2025-09-03 22:09:29,194: INFO: common: created directory at: artifacts/data_transformation]
+[2025-09-03 22:09:30,859: INFO: main: >>>>>> stage Data Transformation stage completed <<<<<<
 
-2025-09-02 22:37:25,230: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<
-2025-09-02 22:37:25,230: INFO: common: yaml file: config\config.yaml loaded successfuly
-2025-09-02 22:37:25,230: INFO: common: yaml file: params.yaml loaded successfuly
-2025-09-02 22:37:25,230: INFO: common: created directory at : artifacts
-2025-09-02 22:37:25,230: INFO: common: created directory at : artifacts/data_ingestion
-2025-09-02 22:37:26,248: INFO: data_ingestion: artifacts/data_ingestion/data.zip download! with following info: 
-Connection: close
-Content-Length: 7903594
-Cache-Control: max-age=300
-Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
-Content-Type: application/zip
-ETag: "dbc016a060da18070593b83afff580c9b300f0b6ea4147a7988433e04df246ca"
-Strict-Transport-Security: max-age=31536000
-X-Content-Type-Options: nosniff
-X-Frame-Options: deny
-X-XSS-Protection: 1; mode=block
-X-GitHub-Request-Id: BE64:11C9D8:4EFE5:A70C6:68B71FB1
-Accept-Ranges: bytes
-Date: Tue, 02 Sep 2025 17:07:25 GMT
-Via: 1.1 varnish
-X-Served-By: cache-bom-vanm7210097-BOM
-X-Cache: HIT
-X-Cache-Hits: 1
-X-Timer: S1756832845.383020,VS0,VE8
-Vary: Authorization,Accept-Encoding
-Access-Control-Allow-Origin: *
-Cross-Origin-Resource-Policy: cross-origin
-X-Fastly-Request-ID: 37c0fe5ab42fea2efcc083c5191099f610a35459
-Expires: Tue, 02 Sep 2025 17:12:25 GMT
-Source-Age: 20
+x==========x]
+[2025-09-03 22:09:30,859: INFO: main: *******************]
+[2025-09-03 22:09:30,859: INFO: main: >>>>>> stage Model Trainer stage started <<<<<<]
+[2025-09-03 22:09:30,862: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:09:30,864: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:09:30,864: INFO: common: created directory at: artifacts]
+[2025-09-03 22:09:30,864: INFO: common: created directory at: artifacts/model_trainer]
+[2025-09-03 22:09:30,865: ERROR: main: "'ConfigBox' object has no attribute 'evaluation_strategy'"]
+Traceback (most recent call last):
+  File "box\\box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'evaluation_strategy'
 
+The above exception was the direct cause of the following exception:
 
-2025-09-02 22:37:26,373: INFO: main: >>>>>>> stage Data Ingestion stage completed <<<<<<
+Traceback (most recent call last):
+  File "box\\box.py", line 633, in box.box.Box.__getattr__
+  File "box\\box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'evaluation_strategy'"
 
+During handling of the above exception, another exception occurred:
 
-2025-09-02 22:37:54,941: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<
-2025-09-02 22:37:54,945: INFO: common: yaml file: config\config.yaml loaded successfuly
-2025-09-02 22:37:54,945: INFO: common: yaml file: params.yaml loaded successfuly
-2025-09-02 22:37:54,945: INFO: common: created directory at : artifacts
-2025-09-02 22:37:54,945: INFO: common: created directory at : artifacts/data_ingestion
-2025-09-02 22:37:54,945: INFO: data_ingestion: File already exists of size: ~7794 KB
-2025-09-02 22:37:55,051: INFO: main: >>>>>>> stage Data Ingestion stage completed <<<<<<
+Traceback (most recent call last):
+  File "box\\box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'evaluation_strategy'
 
+The above exception was the direct cause of the following exception:
 
+Traceback (most recent call last):
+  File "box\\config_box.py", line 29, in box.config_box.ConfigBox.__getattr__
+  File "box\\box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'evaluation_strategy'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'evaluation_strategy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 633, in box.box.Box.__getattr__
+  File "box\\box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'evaluation_strategy'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'evaluation_strategy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\main.py", line 51, in <module>
+    model_trainer.main()
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\pipeline\stage_04_model_trainer.py", line 12, in main
+    model_trainer_config = config.get_model_trainer_config()
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\config\configuration.py", line 83, in get_model_trainer_config
+    evaluation_strategy = params.evaluation_strategy,
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "box\\config_box.py", line 31, in box.config_box.ConfigBox.__getattr__
+  File "box\\box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'evaluation_strategy'"
+[2025-09-03 22:10:43,259: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-09-03 22:10:43,262: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:10:43,264: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:10:43,264: INFO: common: created directory at: artifacts]
+[2025-09-03 22:10:43,264: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-03 22:10:43,265: INFO: data_ingestion: File already exists of size: ~ 7718 KB]
+[2025-09-03 22:10:43,354: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:10:43,354: INFO: main: >>>>>> stage Data Validation stage started <<<<<<]
+[2025-09-03 22:10:43,357: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:10:43,357: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:10:43,358: INFO: common: created directory at: artifacts]
+[2025-09-03 22:10:43,359: INFO: common: created directory at: artifacts/data_validation]
+[2025-09-03 22:10:43,360: INFO: main: >>>>>> stage Data Validation stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:10:43,360: INFO: main: >>>>>> stage Data Transformation stage started <<<<<<]
+[2025-09-03 22:10:43,362: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:10:43,364: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:10:43,364: INFO: common: created directory at: artifacts]
+[2025-09-03 22:10:43,364: INFO: common: created directory at: artifacts/data_transformation]
+[2025-09-03 22:10:44,923: INFO: main: >>>>>> stage Data Transformation stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:10:44,923: INFO: main: *******************]
+[2025-09-03 22:10:44,924: INFO: main: >>>>>> stage Model Trainer stage started <<<<<<]
+[2025-09-03 22:10:44,925: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:10:44,927: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:10:44,927: INFO: common: created directory at: artifacts]
+[2025-09-03 22:10:44,927: INFO: common: created directory at: artifacts/model_trainer]
+[2025-09-03 22:10:44,928: ERROR: main: "'ConfigBox' object has no attribute 'evaluation_strategy'"]
+Traceback (most recent call last):
+  File "box\\box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'evaluation_strategy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 633, in box.box.Box.__getattr__
+  File "box\\box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'evaluation_strategy'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'evaluation_strategy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box\\config_box.py", line 29, in box.config_box.ConfigBox.__getattr__
+  File "box\\box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'evaluation_strategy'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'evaluation_strategy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 633, in box.box.Box.__getattr__
+  File "box\\box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'evaluation_strategy'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'evaluation_strategy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\main.py", line 51, in <module>
+    model_trainer.main()
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\pipeline\stage_04_model_trainer.py", line 12, in main
+    model_trainer_config = config.get_model_trainer_config()
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\config\configuration.py", line 83, in get_model_trainer_config
+    eval_strategy = params.evaluation_strategy,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "box\\config_box.py", line 31, in box.config_box.ConfigBox.__getattr__
+  File "box\\box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'evaluation_strategy'"
+[2025-09-03 22:11:06,744: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-09-03 22:11:06,746: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:11:06,748: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:11:06,748: INFO: common: created directory at: artifacts]
+[2025-09-03 22:11:06,748: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-03 22:11:06,749: INFO: data_ingestion: File already exists of size: ~ 7718 KB]
+[2025-09-03 22:11:06,834: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:11:06,835: INFO: main: >>>>>> stage Data Validation stage started <<<<<<]
+[2025-09-03 22:11:06,837: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:11:06,838: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:11:06,839: INFO: common: created directory at: artifacts]
+[2025-09-03 22:11:06,839: INFO: common: created directory at: artifacts/data_validation]
+[2025-09-03 22:11:06,840: INFO: main: >>>>>> stage Data Validation stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:11:06,841: INFO: main: >>>>>> stage Data Transformation stage started <<<<<<]
+[2025-09-03 22:11:06,843: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:11:06,844: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:11:06,844: INFO: common: created directory at: artifacts]
+[2025-09-03 22:11:06,845: INFO: common: created directory at: artifacts/data_transformation]
+[2025-09-03 22:11:08,393: INFO: main: >>>>>> stage Data Transformation stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:11:08,393: INFO: main: *******************]
+[2025-09-03 22:11:08,393: INFO: main: >>>>>> stage Model Trainer stage started <<<<<<]
+[2025-09-03 22:11:08,393: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:11:08,399: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:11:08,400: INFO: common: created directory at: artifacts]
+[2025-09-03 22:11:08,400: INFO: common: created directory at: artifacts/model_trainer]
+[2025-09-03 22:11:08,400: ERROR: main: ModelTrainerConfig.__init__() got an unexpected keyword argument 'eval_strategy']
+Traceback (most recent call last):
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\main.py", line 51, in <module>
+    model_trainer.main()
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\pipeline\stage_04_model_trainer.py", line 12, in main
+    model_trainer_config = config.get_model_trainer_config()
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\config\configuration.py", line 74, in get_model_trainer_config
+    model_trainer_config = ModelTrainerConfig(
+                           ^^^^^^^^^^^^^^^^^^^
+TypeError: ModelTrainerConfig.__init__() got an unexpected keyword argument 'eval_strategy'
+[2025-09-03 22:11:45,512: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-09-03 22:11:45,515: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:11:45,516: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:11:45,516: INFO: common: created directory at: artifacts]
+[2025-09-03 22:11:45,516: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-03 22:11:45,517: INFO: data_ingestion: File already exists of size: ~ 7718 KB]
+[2025-09-03 22:11:45,606: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:11:45,607: INFO: main: >>>>>> stage Data Validation stage started <<<<<<]
+[2025-09-03 22:11:45,609: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:11:45,611: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:11:45,611: INFO: common: created directory at: artifacts]
+[2025-09-03 22:11:45,612: INFO: common: created directory at: artifacts/data_validation]
+[2025-09-03 22:11:45,613: INFO: main: >>>>>> stage Data Validation stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:11:45,613: INFO: main: >>>>>> stage Data Transformation stage started <<<<<<]
+[2025-09-03 22:11:45,615: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:11:45,616: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:11:45,617: INFO: common: created directory at: artifacts]
+[2025-09-03 22:11:45,617: INFO: common: created directory at: artifacts/data_transformation]
+[2025-09-03 22:11:47,175: INFO: main: >>>>>> stage Data Transformation stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:11:47,176: INFO: main: *******************]
+[2025-09-03 22:11:47,176: INFO: main: >>>>>> stage Model Trainer stage started <<<<<<]
+[2025-09-03 22:11:47,178: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:11:47,180: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:11:47,180: INFO: common: created directory at: artifacts]
+[2025-09-03 22:11:47,180: INFO: common: created directory at: artifacts/model_trainer]
+[2025-09-03 22:11:47,181: ERROR: main: "'ConfigBox' object has no attribute 'evaluation_strategy'"]
+Traceback (most recent call last):
+  File "box\\box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'evaluation_strategy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 633, in box.box.Box.__getattr__
+  File "box\\box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'evaluation_strategy'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'evaluation_strategy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box\\config_box.py", line 29, in box.config_box.ConfigBox.__getattr__
+  File "box\\box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'evaluation_strategy'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'evaluation_strategy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 633, in box.box.Box.__getattr__
+  File "box\\box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'evaluation_strategy'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'evaluation_strategy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\main.py", line 51, in <module>
+    model_trainer.main()
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\pipeline\stage_04_model_trainer.py", line 12, in main
+    model_trainer_config = config.get_model_trainer_config()
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\config\configuration.py", line 83, in get_model_trainer_config
+    eval_strategy = params.evaluation_strategy,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "box\\config_box.py", line 31, in box.config_box.ConfigBox.__getattr__
+  File "box\\box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'evaluation_strategy'"
+[2025-09-03 22:17:38,136: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-09-03 22:17:38,139: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:17:38,140: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:17:38,141: INFO: common: created directory at: artifacts]
+[2025-09-03 22:17:38,141: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-03 22:17:38,141: INFO: data_ingestion: File already exists of size: ~ 7718 KB]
+[2025-09-03 22:17:38,230: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:17:38,231: INFO: main: >>>>>> stage Data Validation stage started <<<<<<]
+[2025-09-03 22:17:38,233: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:17:38,234: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:17:38,235: INFO: common: created directory at: artifacts]
+[2025-09-03 22:17:38,235: INFO: common: created directory at: artifacts/data_validation]
+[2025-09-03 22:17:38,237: INFO: main: >>>>>> stage Data Validation stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:17:38,237: INFO: main: >>>>>> stage Data Transformation stage started <<<<<<]
+[2025-09-03 22:17:38,239: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:17:38,240: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:17:38,240: INFO: common: created directory at: artifacts]
+[2025-09-03 22:17:38,241: INFO: common: created directory at: artifacts/data_transformation]
+[2025-09-03 22:17:40,216: INFO: main: >>>>>> stage Data Transformation stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:17:40,216: INFO: main: *******************]
+[2025-09-03 22:17:40,216: INFO: main: >>>>>> stage Model Trainer stage started <<<<<<]
+[2025-09-03 22:17:40,216: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:17:40,221: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:17:40,221: INFO: common: created directory at: artifacts]
+[2025-09-03 22:17:40,222: INFO: common: created directory at: artifacts/model_trainer]
+[2025-09-03 22:17:40,222: ERROR: main: "'ConfigBox' object has no attribute 'evaluation_strategy'"]
+Traceback (most recent call last):
+  File "box\\box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'evaluation_strategy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 633, in box.box.Box.__getattr__
+  File "box\\box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'evaluation_strategy'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'evaluation_strategy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box\\config_box.py", line 29, in box.config_box.ConfigBox.__getattr__
+  File "box\\box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'evaluation_strategy'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'evaluation_strategy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 633, in box.box.Box.__getattr__
+  File "box\\box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'evaluation_strategy'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'evaluation_strategy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\main.py", line 51, in <module>
+    model_trainer.main()
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\pipeline\stage_04_model_trainer.py", line 12, in main
+    model_trainer_config = config.get_model_trainer_config()
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\config\configuration.py", line 83, in get_model_trainer_config
+    eval_strategy = params.evaluation_strategy,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "box\\config_box.py", line 31, in box.config_box.ConfigBox.__getattr__
+  File "box\\box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'evaluation_strategy'"
+[2025-09-03 22:18:56,880: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-09-03 22:18:56,883: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:18:56,884: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:18:56,885: INFO: common: created directory at: artifacts]
+[2025-09-03 22:18:56,885: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-03 22:18:56,886: INFO: data_ingestion: File already exists of size: ~ 7718 KB]
+[2025-09-03 22:18:56,976: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:18:56,976: INFO: main: >>>>>> stage Data Validation stage started <<<<<<]
+[2025-09-03 22:18:56,978: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:18:56,979: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:18:56,980: INFO: common: created directory at: artifacts]
+[2025-09-03 22:18:56,980: INFO: common: created directory at: artifacts/data_validation]
+[2025-09-03 22:18:56,982: INFO: main: >>>>>> stage Data Validation stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:18:56,982: INFO: main: >>>>>> stage Data Transformation stage started <<<<<<]
+[2025-09-03 22:18:56,984: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:18:56,986: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:18:56,986: INFO: common: created directory at: artifacts]
+[2025-09-03 22:18:56,986: INFO: common: created directory at: artifacts/data_transformation]
+[2025-09-03 22:18:58,541: INFO: main: >>>>>> stage Data Transformation stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:18:58,541: INFO: main: *******************]
+[2025-09-03 22:18:58,541: INFO: main: >>>>>> stage Model Trainer stage started <<<<<<]
+[2025-09-03 22:18:58,544: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:18:58,545: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:18:58,545: INFO: common: created directory at: artifacts]
+[2025-09-03 22:18:58,546: INFO: common: created directory at: artifacts/model_trainer]
+[2025-09-03 22:18:58,546: ERROR: main: "'ConfigBox' object has no attribute 'evaluation_strategy'"]
+Traceback (most recent call last):
+  File "box\\box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'evaluation_strategy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 633, in box.box.Box.__getattr__
+  File "box\\box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'evaluation_strategy'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'evaluation_strategy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box\\config_box.py", line 29, in box.config_box.ConfigBox.__getattr__
+  File "box\\box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'evaluation_strategy'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'evaluation_strategy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 633, in box.box.Box.__getattr__
+  File "box\\box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'evaluation_strategy'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box\\box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'evaluation_strategy'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\main.py", line 51, in <module>
+    model_trainer.main()
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\pipeline\stage_04_model_trainer.py", line 12, in main
+    model_trainer_config = config.get_model_trainer_config()
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\config\configuration.py", line 84, in get_model_trainer_config
+    eval_steps = params.evaluation_strategy,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "box\\config_box.py", line 31, in box.config_box.ConfigBox.__getattr__
+  File "box\\box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'evaluation_strategy'"
+[2025-09-03 22:19:15,614: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-09-03 22:19:15,616: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:19:15,619: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:19:15,619: INFO: common: created directory at: artifacts]
+[2025-09-03 22:19:15,619: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-03 22:19:15,619: INFO: data_ingestion: File already exists of size: ~ 7718 KB]
+[2025-09-03 22:19:15,710: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:19:15,710: INFO: main: >>>>>> stage Data Validation stage started <<<<<<]
+[2025-09-03 22:19:15,712: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:19:15,714: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:19:15,715: INFO: common: created directory at: artifacts]
+[2025-09-03 22:19:15,715: INFO: common: created directory at: artifacts/data_validation]
+[2025-09-03 22:19:15,716: INFO: main: >>>>>> stage Data Validation stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:19:15,716: INFO: main: >>>>>> stage Data Transformation stage started <<<<<<]
+[2025-09-03 22:19:15,720: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:19:15,721: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:19:15,722: INFO: common: created directory at: artifacts]
+[2025-09-03 22:19:15,722: INFO: common: created directory at: artifacts/data_transformation]
+[2025-09-03 22:19:17,270: INFO: main: >>>>>> stage Data Transformation stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:19:17,270: INFO: main: *******************]
+[2025-09-03 22:19:17,270: INFO: main: >>>>>> stage Model Trainer stage started <<<<<<]
+[2025-09-03 22:19:17,273: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:19:17,274: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:19:17,274: INFO: common: created directory at: artifacts]
+[2025-09-03 22:19:17,275: INFO: common: created directory at: artifacts/model_trainer]
+[2025-09-03 22:19:25,248: ERROR: main: Using the `Trainer` with `PyTorch` requires `accelerate>=0.26.0`: Please run `pip install transformers[torch]` or `pip install 'accelerate>=0.26.0'`]
+Traceback (most recent call last):
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\main.py", line 51, in <module>
+    model_trainer.main()
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\pipeline\stage_04_model_trainer.py", line 14, in main
+    model_trainer_config.train()
+  File "C:\Ghughuti\Udemy_Krish_GenAI\mini_projects\nlp_project\src\textSummarizer\conponents\model_trainer.py", line 34, in train
+    trainer_args = TrainingArguments(
+                   ^^^^^^^^^^^^^^^^^^
+  File "<string>", line 134, in __init__
+  File "C:\Users\vijay\miniconda3\envs\conda_311\Lib\site-packages\transformers\training_args.py", line 1803, in __post_init__
+    self.device
+  File "C:\Users\vijay\miniconda3\envs\conda_311\Lib\site-packages\transformers\training_args.py", line 2332, in device
+    return self._setup_devices
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vijay\miniconda3\envs\conda_311\Lib\site-packages\transformers\utils\generic.py", line 74, in __get__
+    cached = self.fget(obj)
+             ^^^^^^^^^^^^^^
+  File "C:\Users\vijay\miniconda3\envs\conda_311\Lib\site-packages\transformers\training_args.py", line 2202, in _setup_devices
+    raise ImportError(
+ImportError: Using the `Trainer` with `PyTorch` requires `accelerate>=0.26.0`: Please run `pip install transformers[torch]` or `pip install 'accelerate>=0.26.0'`
+[2025-09-03 22:21:12,457: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2025-09-03 22:21:12,459: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:21:12,461: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:21:12,461: INFO: common: created directory at: artifacts]
+[2025-09-03 22:21:12,462: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-03 22:21:12,462: INFO: data_ingestion: File already exists of size: ~ 7718 KB]
+[2025-09-03 22:21:12,556: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:21:12,556: INFO: main: >>>>>> stage Data Validation stage started <<<<<<]
+[2025-09-03 22:21:12,559: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:21:12,560: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:21:12,560: INFO: common: created directory at: artifacts]
+[2025-09-03 22:21:12,560: INFO: common: created directory at: artifacts/data_validation]
+[2025-09-03 22:21:12,562: INFO: main: >>>>>> stage Data Validation stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:21:12,562: INFO: main: >>>>>> stage Data Transformation stage started <<<<<<]
+[2025-09-03 22:21:12,564: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:21:12,565: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:21:12,566: INFO: common: created directory at: artifacts]
+[2025-09-03 22:21:12,566: INFO: common: created directory at: artifacts/data_transformation]
+[2025-09-03 22:21:14,132: INFO: main: >>>>>> stage Data Transformation stage completed <<<<<<
+
+x==========x]
+[2025-09-03 22:21:14,133: INFO: main: *******************]
+[2025-09-03 22:21:14,133: INFO: main: >>>>>> stage Model Trainer stage started <<<<<<]
+[2025-09-03 22:21:14,135: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-09-03 22:21:14,137: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-03 22:21:14,137: INFO: common: created directory at: artifacts]
+[2025-09-03 22:21:14,137: INFO: common: created directory at: artifacts/model_trainer]
